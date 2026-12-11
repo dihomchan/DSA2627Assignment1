@@ -122,7 +122,7 @@ void Admin::manageStockMovement(Inventory &sys)
             cout << "[Error] Item ID '" << id << "' not found.\n";
             return;
         }
-        
+
         cout << "1. Stock-In (Restock)\n"
              << "2. Stock-Out (Issue/Sale)\n"
              << "0. Back\n"
@@ -431,6 +431,20 @@ void Admin::displayMenu(Inventory &sys, Staff staffs[], int &staffCount)
             break;
         case 7:
             sortMenu(sys);
+            if (sys.getIsModified()){
+                sys.displayAllInventory();
+                string saveChoice;
+                cout << "\nDo you want to save the sorted order to '" << sys.getFileName() << "'? (Y/N): ";
+                cin >> saveChoice;
+
+                if (saveChoice == "Y" || saveChoice == "y") {
+                    if (sys.saveToFile()) {
+                        cout << "[Success] Sorted inventory saved to '" << sys.getFileName() << "'.\n";
+                    }
+                } else {
+                    cout << "Fail to save to '" << sys.getFileName() << "'.\n";
+                }
+            }
             break;
         case 8:
             sys.displayLowStockAlerts();

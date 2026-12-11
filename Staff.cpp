@@ -48,7 +48,7 @@ void Staff::displayMenu(Inventory &sys) {
         switch (choice) {
             case 1: sys.displayAllInventory(); break;
             case 2: searchMenu(sys); break;
-            case 3: sortMenu(sys); break;
+            case 3: sortMenu(sys); sys.displayAllInventory(); break;
             case 4: sys.displayLowStockAlerts(); break;
             case 0: cout << "Logging out from Staff session...\n"; break;
             default: cout << "[Error] Invalid option. Try again.\n";

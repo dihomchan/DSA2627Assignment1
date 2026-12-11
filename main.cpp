@@ -11,7 +11,7 @@ int main() {
     // Use inventory_500 for 500 items
     // Use inventory_1000 for 1000 items
 
-    Inventory system("inventory_100.txt");
+    Inventory system("inventory_1000.txt");
     if (system.loadFromFile()) {
         cout << "[System] Loaded " << system.getItemCount() << " records from '" << system.getFileName() << "'.\n";
     }
@@ -90,16 +90,7 @@ int main() {
             } else {
                 staffs[staffIndex].displayMenu(system);
             }
-        } else if (roleChoice == 0) {
-            if (system.getIsModified()) {
-                system.saveToFile();
-                cout << "[System] All changes saved to '" << system.getFileName() << "'. Goodbye!\n";
-            } else {
-                cout << "[System] Exiting system. Original file '" << system.getFileName() << "' was not altered. Goodbye!\n";
-            }
-        } else {
-            cout << "[Error] Invalid selection. Please choose 1, 2, or 0.\n";
-        }
+        } else if (roleChoice == 0) cout << "Goodbye!";
     } while (roleChoice != 0);
 
     return 0;

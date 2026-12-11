@@ -576,6 +576,7 @@ void Inventory::selectionSort(int criteria, bool silent)
              << " -> Comparisons    : " << comparisons << "\n"
              << " -> Swaps          : " << swaps << "\n"
              << " -> Execution Time : " << fixed << setprecision(4) << durationMs << " ms\n";
+        isModified = true;
     }
 }
 
@@ -626,6 +627,7 @@ void Inventory::insertionSort(int criteria, bool silent)
              << " -> Moves/Shifts   : " << moves << "\n"
              << " -> Execution Time : " << fixed << setprecision(4) << durationMs << " ms\n";
     }
+    isModified = true;
 }
 
 int Inventory::binarySearchByID(string targetID)

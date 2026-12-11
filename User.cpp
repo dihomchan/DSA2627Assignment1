@@ -84,5 +84,4 @@ void User::sortMenu(Inventory& sys) {
         cout << "[Error] Invalid algorithm choice.\n";
         return;
     }
-    sys.displayAllInventory();
 }
