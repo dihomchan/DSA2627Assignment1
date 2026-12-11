@@ -7,8 +7,8 @@ using namespace std;
 
 int main() {
 
-    // Use inventory_100 for 10 items (default)
-    // Use inventory_500 for 100 items
+    // Use inventory_100 for 100 items (default)
+    // Use inventory_500 for 500 items
     // Use inventory_1000 for 1000 items
 
     Inventory system("inventory_100.txt");
