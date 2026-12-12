@@ -442,7 +442,6 @@ void Admin::displayMenu(Inventory &sys, Staff staffs[], int &staffCount)
                         cout << "[Success] Sorted inventory saved to '" << sys.getFileName() << "'.\n";
                     }
                 } else {
-                    sys.loadFromFile();
                     cout << "Fail to save to '" << sys.getFileName() << "'.\n";
                 }
             }

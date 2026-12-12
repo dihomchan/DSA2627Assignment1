@@ -11,7 +11,7 @@ int main() {
     // Use inventory_500 for 500 items
     // Use inventory_1000 for 1000 items
 
-    Inventory system("inventory_1000.txt");
+    Inventory system("inventory_100.txt");
     if (system.loadFromFile()) {
         cout << "[System] Loaded " << system.getItemCount() << " records from '" << system.getFileName() << "'.\n";
     }
